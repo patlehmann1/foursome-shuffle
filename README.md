@@ -2,6 +2,8 @@
 
 An 8-bit tee sheet generator for a weekly golf league. Paste in the roster, hit **SHUFFLE!**, and everyone gets dealt into random foursomes with tee times ready to book.
 
+**[Play it live](https://patricklehmann.io/foursome-shuffle/)**
+
 ![Tee sheet after a shuffle](screenshots/tee-sheet.png)
 
 ## Features
